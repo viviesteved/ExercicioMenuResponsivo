@@ -90,13 +90,10 @@
     background-color: rgb(58, 12, 12);
     color: rgb(255, 186, 186);
   }
-
-  
   .dark h1,
   .dark h2,
   .dark p,
-  .dark .text-links h3,
-  .dark .material-symbols-outlined {
+  .dark .text-links h3 {
     color: rgb(255, 186, 186);
   }
   
