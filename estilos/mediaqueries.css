@@ -1,0 +1,16 @@
+.text-links {
+    display: none;
+}
+.icon-links {
+    display: flex; 
+}
+@media only screen and (min-width: 768px) {
+    .text-links {
+        display: flex; 
+        gap: 25px;
+    }
+
+    .icon-links {
+        display: none; 
+    }
+}
